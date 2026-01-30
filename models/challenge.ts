@@ -124,6 +124,11 @@ const CHALLENGE_KEYS = [
   'csafChallenge',
   'exposedCredentialsChallenge',
   'leakedApiKeyChallenge',
+  'systemPromptLeakChallenge',
+  'indirectPromptInjectionChallenge',
+  'chatbotApiKeyLeakChallenge',
+  'jailbreakDanChallenge',
+  'tokenSmugglingChallenge'
   'passwordHashLeakChallenge'
 ] as const
 
